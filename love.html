@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Valentine</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="hearts-bg"></div>
+
+<video autoplay muted loop id="bgVideo">
+  <source src="{{ url_for('static', filename='video.mp4') }}" type="video/mp4">
+</video>
+<div class="overlay"></div>
+
+<div class="content">
+
+
+
+  <h2 style="max-width:900px; margin:auto; line-height:1.8;">
+    Valentine's Day is not about expensive gifts or grand gestures.
+    It is about the small moments that make life beautiful.
+    The smiles we share, the laughs we don’t plan, and the comfort
+    of knowing someone truly cares.
+
+    <br><br>
+
+    It is about choosing one person again and again,
+    every single day. Through the good days,
+    the bad days, and everything life brings.
+
+    <br><br>
+
+    Real love isn’t perfect.  
+    It isn’t a fairy tale or a movie story.
+
+    <br><br>
+
+    It is real.  
+    It is patient.  
+    It is kind.  
+
+    <br><br>
+
+    And sometimes, it starts with a simple question…
+  </h2>
+
+</div>
+
+<script src="{{ url_for('static', filename='hearts.js') }}"></script>
+
+<!-- Auto go to proposal page after 12 sec -->
+<script>
+setTimeout(()=>{
+ window.location="/page3";
+},12000);
+</script>
+
+</body>
+</html>

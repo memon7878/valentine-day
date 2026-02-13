@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Scene 2</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+
+  <body>
+    <video autoplay muted loop id="bgVideo">
+      <source
+        src="{{ url_for('static', filename='video.mp4') }}"
+        type="video/mp4"
+      />
+    </video>
+    <div class="overlay"></div>
+    <div class="hearts-bg"></div>
+
+    <div class="content">
+      <h1 id="story"></h1>
+    </div>
+
+    <script src="{{ url_for('static', filename='typing.js') }}"></script>
+    <script src="{{ url_for('static', filename='confetti.js') }}"></script>
+
+    <script src="{{ url_for('static', filename='HeartS.js') }}"></script>
+
+    <script>
+      typeText("story", "So I made something for you.", 70);
+      setTimeout(() => {
+        window.location="/love";
+
+      }, 4500);
+    </script>
+  </body>
+</html>
